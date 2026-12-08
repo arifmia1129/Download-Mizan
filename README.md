@@ -23,7 +23,7 @@ A calm desktop companion for Muslims: jamat reminders, gentle dhikr prompts and 
 All versions and release notes: **[Releases](https://github.com/arifmia1129/Download-Mizan/releases)**
 
 > [!IMPORTANT]
-> **Windows shows "Windows protected your PC"?** That's normal for new apps. Click **More info**, then **Run anyway**. You'll only see it once.
+> **Windows shows "Windows protected your PC"?** That's normal for new apps. Click **More info**, then **Run anyway**. You'll only see it once. [See screenshot ↓](#windows)
 >
 > **macOS says Mizan "can't be opened"?** Right-click Mizan in Applications → **Open** → **Open**. Also only once.
 
@@ -52,8 +52,13 @@ All versions and release notes: **[Releases](https://github.com/arifmia1129/Down
 
 ### Windows
 1. Run `Mizan-Windows-Setup.exe`.
-2. If a blue **"Windows protected your PC"** box appears, click the small **More info** link, then **Run anyway**.
-3. Mizan lives in the system tray (bottom-right). Click the icon to open the dashboard.
+2. If a blue **"Windows protected your PC"** box appears, don't worry — Windows shows this for new apps it hasn't seen many times yet.
+   1. Click the small **More info** link.
+   2. A **Run anyway** button appears next to **Don't run**. Click it.
+
+   <img src="docs/windows-smartscreen.jpg" alt="Windows protected your PC dialog: click More info, then Run anyway" width="520">
+
+3. Follow the installer. Mizan then lives in the system tray (bottom-right, you may need to click **^** to see it). Click the icon to open the dashboard.
 
 > Mizan isn't code-signed yet, which is why macOS and Windows show these one-time warnings.
 
